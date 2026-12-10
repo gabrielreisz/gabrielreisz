@@ -1,8 +1,8 @@
 <h1 align="center">Olá, eu sou o Gabriel Reis 👋</h1>
 
 <p align="center">
-Estudante de Ciência de Dados na UFMG. Gosto de pegar dado bruto e levar até algo que alguém usa: um modelo servido por API, um painel, uma análise que responde uma pergunta concreta.<br>
-Procurando estágio em ciência de dados.
+Estudante de Ciência de Dados na Universidade Federal de Minas Gerais (UFMG).<br>
+Áreas de interesse: análise de dados, business intelligence (BI), SQL, machine learning, engenharia de dados e IA aplicada (LLMs e RAG).
 </p>
 
 <p align="center">
