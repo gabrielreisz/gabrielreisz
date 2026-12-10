@@ -20,8 +20,11 @@ Estudante de Ciência de Dados na Universidade Federal de Minas Gerais (UFMG).<b
 | [OlheiroPy](https://github.com/gabrielreisz/OlheiroPy) | acha jogadores do Brasileirão com perfil parecido ao de um jogador das ligas europeias | Python, scikit-learn, Streamlit |
 | [fifa-world-cup-analytics](https://github.com/gabrielreisz/fifa-world-cup-analytics) | ratings Elo, inferência e previsão de partidas das Copas, com [painel no ar](https://gabrielreisz-fifa-world-cup-analytics-appstreamlit-app-iynv35.streamlit.app) | Python, Streamlit, FastAPI |
 | [brumadinho-censo2022](https://github.com/gabrielreisz/brumadinho-censo2022) | Censo 2022 do IBGE recortado por distrito em Brumadinho (MG), com [painel](https://gabrielreisz.github.io/brumadinho-censo2022/) | Python |
+| [tp2-enem](https://github.com/gabrielreisz/tp2-enem) | microdados do ENEM 2023 de MG em MySQL: modelagem e otimização de consultas com índices e `EXPLAIN ANALYZE`, em grupo | MySQL, SQL, Python |
 | [consultoria-do-blibblon](https://github.com/gabrielreisz/consultoria-do-blibblon) | árvore AVL, tabela hash, heap e union-find escritos do zero, com experimentos de desempenho | C++11 |
 | [diarybets](https://github.com/gabrielreisz/diarybets) | diário de acompanhamento da diabetes, em grupo; fiz a maior parte do código | C++17, Qt, SQLite |
+
+Outros: [leoTV](https://github.com/gabrielreisz/leoTV) (ranking de CS2 com a API do FACEIT, em Python e Streamlit) e [ufmg-sites](https://github.com/gabrielreisz/ufmg-sites) (páginas de revisão das matérias, em HTML).
 
 Outros em C++: [forja-do-blibblon](https://github.com/gabrielreisz/forja-do-blibblon) (matriz esparsa), [manipulando_pnm](https://github.com/gabrielreisz/manipulando_pnm) (editor de imagens), [canvas-editor-cpp](https://github.com/gabrielreisz/canvas-editor-cpp) (arte ASCII com Qt) e [ValorantPacManSFML](https://github.com/gabrielreisz/ValorantPacManSFML) (jogo em SFML).
 
