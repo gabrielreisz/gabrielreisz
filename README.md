@@ -1,109 +1,62 @@
 <h1 align="center">Olá, eu sou o Gabriel Reis 👋</h1>
 
-###
+<p align="center">
+Estudante de Ciência de Dados na UFMG. Gosto de pegar dado bruto e levar até algo que alguém usa: um modelo servido por API, um painel, uma análise que responde uma pergunta concreta.<br>
+Procurando estágio em ciência de dados.
+</p>
 
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=onedark" />
-</div>
+<p align="center">
+<a href="https://www.linkedin.com/in/gabrielcreiss"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:gcostareis02@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+<a href="https://www.youtube.com/@Gabrielcreisz"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+<a href="https://www.instagram.com/gabrielcreisz/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+</p>
 
----
+## Projetos em destaque
 
-### 💻 Resumo Profissional
+| Projeto | O que é | Stack |
+|---|---|---|
+| [GameChurn](https://github.com/gabrielreisz/GameChurn) | previsão de churn de jogadores, do dado bruto até uma API em produção | Python, LightGBM, FastAPI, Docker |
+| [OlheiroPy](https://github.com/gabrielreisz/OlheiroPy) | acha jogadores do Brasileirão com perfil parecido ao de um jogador das ligas europeias | Python, scikit-learn, Streamlit |
+| [fifa-world-cup-analytics](https://github.com/gabrielreisz/fifa-world-cup-analytics) | ratings Elo, inferência e previsão de partidas das Copas, com [painel no ar](https://gabrielreisz-fifa-world-cup-analytics-appstreamlit-app-iynv35.streamlit.app) | Python, Streamlit, FastAPI |
+| [brumadinho-censo2022](https://github.com/gabrielreisz/brumadinho-censo2022) | Censo 2022 do IBGE recortado por distrito em Brumadinho (MG), com [painel](https://gabrielreisz.github.io/brumadinho-censo2022/) | Python |
+| [consultoria-do-blibblon](https://github.com/gabrielreisz/consultoria-do-blibblon) | árvore AVL, tabela hash, heap e union-find escritos do zero, com experimentos de desempenho | C++11 |
+| [diarybets](https://github.com/gabrielreisz/diarybets) | diário de acompanhamento da diabetes, em grupo; fiz a maior parte do código | C++17, Qt, SQLite |
 
-Sou estudante de **Ciência de Dados na Universidade Federal de Minas Gerais (UFMG)** com uma sólida base técnica em **Tecnologia da Informação** adquirida no **Curso Técnico Integrado em Informática (IFMG Sabará)**. Estou ativamente buscando oportunidades desafiadoras para aplicar e expandir minhas habilidades técnicas e contribuir com projetos inovadores.
+Outros em C++: [forja-do-blibblon](https://github.com/gabrielreisz/forja-do-blibblon) (matriz esparsa), [manipulando_pnm](https://github.com/gabrielreisz/manipulando_pnm) (editor de imagens), [canvas-editor-cpp](https://github.com/gabrielreisz/canvas-editor-cpp) (arte ASCII com Qt) e [ValorantPacManSFML](https://github.com/gabrielreisz/ValorantPacManSFML) (jogo em SFML).
 
----
+## Ferramentas
 
-### 🎓 Formação e Conhecimentos
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40" alt="pandas">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" height="40" alt="scikit-learn">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="40" alt="FastAPI">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="Docker">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="MySQL">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="40" alt="SQLite">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="C++">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git">
+</p>
 
-<h2 align="left">
-    <ul>
-        <li>
-            <b>Formação Acadêmica:</b><br>
-            &nbsp; &nbsp; <ul>
-                <li><b>Bacharelado em Ciência de Dados</b> - <b>Universidade Federal de Minas Gerais (UFMG)</b> (Em andamento )</li>
-                <li><b>Bacharelado em Ciência da Computação</b> - <b>Universidade Federal de Viçosa (UFV)</b> (2025 - 1 ano cursado antes da transferência para Ciência de Dados)</li>
-                <li><b>Curso Técnico Integrado em Informática</b> - <b>IFMG Sabará</b> (2018-2021)</li>
-            </ul>
-        </li>
-        <li>
-            <b>Linguagens:</b> Português (Nativo), <b>Inglês (Intermediário)</b>
-        </li>
-        <li>
-            <b>Principais Competências:</b> <b>C++</b>, <b>HTML</b>, <b>PHP</b>, <b>PYTHON<b/>
-        </li>
-    </ul>
-</h2>
+Python, pandas, scikit-learn, LightGBM, Streamlit, FastAPI, Docker, SQL (MySQL e SQLite), C++ e Git.
 
----
+## Formação
 
-### 🛠️ Minhas Ferramentas e Tecnologias
+- Bacharelado em Ciência de Dados, UFMG (em andamento)
+- Ciência da Computação, UFV (2025, um ano antes da transferência)
+- Técnico Integrado em Informática, IFMG Sabará (2018 a 2021)
 
-<div align="center">
-    <p><strong>Linguagens e Frameworks que utilizo:</strong></p>
-</div>
-<div align="center">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="60" alt="cplusplus logo" />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="60" alt="c logo" />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" height="60" alt="matlab logo" />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="60" alt="html5 logo" />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="60" alt="css logo" />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="60" alt="php logo" />
-</div>
+Inglês intermediário.
 
----
+## Atividade
 
-### 📊 Estatísticas do GitHub
+<p align="center">
+<img src="https://github-readme-stat-tau.vercel.app/api/top-langs?username=gabrielreisz&locale=pt-br&layout=compact&card_width=320&langs_count=6&theme=dracula" height="150" alt="Linguagens mais usadas">
+</p>
 
-<div align="center">
-    <img src="https://github-readme-stat-tau.vercel.app/api?username=gabrielreisz&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph" />
-    <img src="https://github-readme-stat-tau.vercel.app/api/top-langs?username=gabrielreisz&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph" />
-</div>
----
-
-### 🕹️ Meu Gráfico de Contribuições (Pac-Man Game)
-
-<div align="center">
-    <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gabrielreisz/gabrielreisz/output/pacman-contribution-graph-dark.svg">
-        <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gabrielreisz/gabrielreisz/output/pacman-contribution-graph.svg">
-        <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/gabrielreisz/gabrielreisz/output/pacman-contribution-graph.svg">
-    </picture>
-</div>
-
----
-
-### 🔗 Conecte-se Comigo
-
-<div align="center">
-    <a href="https://www.linkedin.com/in/gabrielcreiss" target="_blank">
-        <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="LinkedIn logo" />
-    </a>
-    &nbsp;
-    <a href="mailto:gcostareis02@gmail.com" target="_blank">
-        <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Gmail logo" />
-    </a>
-    &nbsp;
-    <a href="https://www.youtube.com/@Gabrielcreisz" target="_blank">
-        <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="YouTube logo" />
-    </a>
-    &nbsp;
-    <a href="https://www.instagram.com/gabrielcreisz/" target="_blank">
-        <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Instagram logo" />
-    </a>
-    &nbsp;
-    <a href="https://signal.me/#eu/z2AtnE4_igJ57WXHLFnErye-7aeyl7cTKuFU-qiQCKeAhRPKnOhEbIP_EZohlU5R" target="_blank">
-        <img src="https://img.shields.io/static/v1?message=Signal&logo=signal&label=&color=3a76f0&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Signal logo" />
-    </a>
-</div>
-
----
-
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=onedark" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gabrielreisz/gabrielreisz/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gabrielreisz/gabrielreisz/output/pacman-contribution-graph.svg">
+  <img alt="Gráfico de contribuições em forma de Pac-Man" src="https://raw.githubusercontent.com/gabrielreisz/gabrielreisz/output/pacman-contribution-graph.svg">
+</picture>
